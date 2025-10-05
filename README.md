@@ -6,10 +6,10 @@ COVID-19 Datasets:
 CovidDeaths.csv: Records of COVID-19 deaths by country, region, and date, covering the period from June 2020 to March 2021.
 CovidVaccinations.csv: Aggregated vaccination data per country and region for the same timeframe.
 
-Python Script:
+**Python Script:**
 import csv to sql.py: Automates the import of the provided CSV datasets into a SQL database, facilitating further data extraction and analysis.
 
-SQL Script:
+**SQL Script:**
 data_exploration_project1.sql: Sample SQL queries that power exploratory analysis—comparing regions, tracking vaccination rollout, calculating mortality rates, and identifying global and regional trends.
 
 **Purpose**
